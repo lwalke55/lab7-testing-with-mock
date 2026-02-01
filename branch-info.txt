@@ -1,12 +1,14 @@
 Branches in this repo (with details):
 
-- dependabot/docker/presidio-anonymizer/python-3.14-windowsservercore
-  SHA: 899a8bc9f5b167b904119a8a2861ef40b405ea78
-  Commits: 3
+- dependabot/docker/presidio-anonymizer/python-3.15.0a5-windowsservercore
+  SHA: 413de15c8b4bb9387ea5cdac88038b8c10253d01
+  Commits: 10
   Recent commits:
-    899a8bc | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-14T22:37:30Z | Bump python in /presidio-anonymizer
-    69116c8 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-14T22:35:31Z | Auto-update branch-info.txt
-    836868c | Author: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-14T18:35:20-04:00 | Initial commit
+    413de15 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2026-02-01T14:48:07Z | Bump python in /presidio-anonymizer
+    e039428 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-24T16:57:47Z | Auto-update branch-info.txt
+    4c05da1 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-16T21:34:44Z | Auto-update branch-info.txt
+    acf1882 | Author: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Committer: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Date: 2025-10-16T21:33:45Z | Merge branch 'lab7'
+    764c4bd | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-16T21:32:49Z | Auto-update branch-info.txt
 - dependabot/github_actions/actions/checkout-6
   SHA: ab699c949843d6f1105a3cd6642543b8f1a01a2b
   Commits: 9
@@ -26,11 +28,11 @@ Branches in this repo (with details):
     69116c8 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-14T22:35:31Z | Auto-update branch-info.txt
     836868c | Author: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-14T18:35:20-04:00 | Initial commit
 - main
-  SHA: 4c05da1db02d1fc14e0c314969e481463b5bda12
-  Commits: 8
+  SHA: e0394287c5671a9eb58da1d65786d37878171ce3
+  Commits: 9
   Recent commits:
+    e039428 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-24T16:57:47Z | Auto-update branch-info.txt
     4c05da1 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-16T21:34:44Z | Auto-update branch-info.txt
     acf1882 | Author: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Committer: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Date: 2025-10-16T21:33:45Z | Merge branch 'lab7'
     764c4bd | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-16T21:32:49Z | Auto-update branch-info.txt
     6448b72 | Author: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Committer: Laron Walker <233176084+lwalke55@users.noreply.github.com> | Date: 2025-10-16T21:32:15Z | added tests in 3 tests files
-    5e1c9f5 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-14T22:37:43Z | Auto-update branch-info.txt
